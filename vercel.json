@@ -1,0 +1,22 @@
+{
+  "headers": [
+    {
+      "source": "/api/reviews",
+      "headers": [
+        {
+          "key": "Access-Control-Allow-Origin",
+          "value": "*"
+        },
+        {
+          "key": "Access-Control-Allow-Methods",
+          "value": "GET"
+        }
+      ]
+    }
+  ],
+  "functions": {
+    "api/reviews.js": {
+      "maxDuration": 15
+    }
+  }
+}
